@@ -20,9 +20,11 @@ O **EcoSense IoT** resolve esse problema prevendo em tempo real se um ambiente e
   6. **Avaliação Final e Veredito:** Seleção da Árvore de Decisão com poda **`max_depth = 5`**, alcançando **98,88% de acurácia no conjunto de teste** com excelente estabilidade (`99,02%` no treino — diferença de apenas `0,14 p.p.`), evitando o *overfitting* observado em árvores mais profundas (`max_depth = None` atingiu `100%` no treino e `99,01%` no teste).
 
 ## Estrutura do Repositório
-```text
 ├── data/
 │   └── occupancy_completo.csv
 ├── Projeto.ipynb
 ├── requirements.txt
 └── README.md
+
+## Apresentação
+A apresentação do projeto se encontra em: https://drive.google.com/file/d/10wc-fdo7FIMCxUvnEbLD8GhHahxrVsCA/view?usp=sharing 
